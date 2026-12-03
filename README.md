@@ -25,7 +25,7 @@ Trabalho com aplicações web e mobile no front-end e APIs no back-end. Gosto de
 ## Projeto em destaque
 
 <a href="https://github.com/devmateusvaz/erp-pdv-multiloja">
-  <img src="https://raw.githubusercontent.com/devmateusvaz/erp-pdv-multiloja/main/assets/banner.svg" alt="ERP + PDV Multiloja" width="100%">
+  <img src="https://raw.githubusercontent.com/devmateusvaz/erp-pdv-multiloja/main/assets/banner.png" alt="ERP + PDV Multiloja" width="100%">
 </a>
 
 **[ERP + PDV Multiloja](https://github.com/devmateusvaz/erp-pdv-multiloja)**: sistema de gestão comercial para varejo, com ponto de venda, cadastros, estoque e relatórios. Roda no Android, no iOS e no navegador, com uma API em .NET 9 que atende várias lojas, cada uma com o seu próprio banco MySQL.
