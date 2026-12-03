@@ -1,146 +1,31 @@
-# 👨🏻‍💻 Mateus Vaz
-
-**`Desenvolvedor FullStack`**
-
-Me chamo **Mateus Vaz**, tenho 17 anos, nasci em **Belo Horizonte - MG** e atualmente resido em **Santo André - SP, no Grande ABC Paulista**.
-
-Atualmente estou cursando o **2º ano do Ensino Médio** e venho estudando desenvolvimento de software através de cursos e projetos práticos.
-
-Tenho maior familiaridade com **HTML, CSS e JavaScript**, além de conhecimentos em **ReactJS, Next.js, TypeScript, PHP, C#, Electron, Prisma e Stripe**.
-
-Estou sempre buscando aprender novas tecnologias, desenvolver projetos e evoluir minhas habilidades na área de programação.
-
----
-
-### 🤖 Linguagens e Tecnologias
-
-<img
-    align="left"
-    alt="HTML"
-    title="HTML"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-/>
-
-<img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
-
-<img
-    align="left"
-    alt="JavaScript"
-    title="JavaScript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
-
-<img
-    align="left"
-    alt="TypeScript"
-    title="TypeScript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
-/>
-
-<img
-    align="left"
-    alt="ReactJS"
-    title="ReactJS"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-/>
-
-<img
-    align="left"
-    alt="Next.js"
-    title="Next.js"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"
-/>
-
-<img
-    align="left"
-    alt="PHP"
-    title="PHP"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
-/>
-
-<img
-    align="left"
-    alt="C#"
-    title="C#"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
-/>
-
-<img
-    align="left"
-    alt="Electron"
-    title="Electron"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg"
-/>
-
-<img
-    align="left"
-    alt="Prisma"
-    title="Prisma"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
-/>
-
-<img
-    align="left"
-    alt="Stripe"
-    title="Stripe"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.simpleicons.org/stripe/635BFF"
-/>
-
-<br/>
-<br/>
-
----
-
-### 📊 Estatísticas
-
 <p align="center">
-  <img 
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=devmateusvaz&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-  <img 
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=devmateusvaz&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
+  <img src="assets/banner.svg" alt="Mateus Vaz, desenvolvedor fullstack" width="100%">
 </p>
 
-<br/>
+## Sobre mim
 
----
+Sou desenvolvedor fullstack, natural de Belo Horizonte (MG) e morando em Santo André (SP), no Grande ABC. Tenho 17 anos, curso o 2º ano do Ensino Médio e estudo desenvolvimento de software por meio de cursos e projetos práticos.
 
-### 🚀 Sobre mim
+Trabalho com aplicações web e mobile no front-end e APIs no back-end. Gosto de entender o problema de quem vai usar o sistema e entregar algo que funcione bem no dia a dia.
 
-- 👨🏻‍💻 17 anos
-- 📍 Santo André - SP
-- 🇧🇷 Natural de Belo Horizonte - MG
-- 🎓 2º ano do Ensino Médio
-- 💻 Foco em desenvolvimento web
-- 🌐 Maior familiaridade com HTML, CSS e JavaScript
-- 🚀 Sempre buscando aprender e desenvolver novos projetos
+## Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,php,cs,dotnet,electron,prisma,mysql,git&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, PHP, C#, .NET, Electron, Prisma, MySQL, Git">
+</p>
+
+| Área | Ferramentas |
+|---|---|
+| Front-end | HTML, CSS, JavaScript, TypeScript, React, Next.js |
+| Mobile | React Native, Expo |
+| Back-end | C#, ASP.NET Core, PHP, Prisma |
+| Banco de dados | MySQL |
+| Outros | Electron, Stripe, Git |
+
+## Projeto em destaque
+
+<a href="https://github.com/devmateusvaz/erp-pdv-multiloja">
+  <img src="https://raw.githubusercontent.com/devmateusvaz/erp-pdv-multiloja/main/assets/banner.svg" alt="ERP + PDV Multiloja" width="100%">
+</a>
+
+**[ERP + PDV Multiloja](https://github.com/devmateusvaz/erp-pdv-multiloja)**: sistema de gestão comercial para varejo, com ponto de venda, cadastros, estoque e relatórios. Roda no Android, no iOS e no navegador, com uma API em .NET 9 que atende várias lojas, cada uma com o seu próprio banco MySQL.

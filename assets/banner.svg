@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1B2A"/>
+      <stop offset="0.6" stop-color="#17384F"/>
+      <stop offset="1" stop-color="#1E496B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="300" rx="18" fill="url(#grid)"/>
+
+  <text x="72" y="118" fill="#9FC3D9" font-size="15" font-weight="600" letter-spacing="3">DESENVOLVEDOR FULLSTACK</text>
+  <text x="72" y="176" fill="#FFFFFF" font-size="54" font-weight="700">Mateus Vaz</text>
+  <text x="72" y="216" fill="#C9D8E3" font-size="19">Aplicações web, mobile e APIs com React, React Native e .NET.</text>
+
+  <!-- Janela de código -->
+  <g transform="translate(820,52)">
+    <rect width="388" height="196" rx="12" fill="#0B1622" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="20" cy="20" r="5" fill="#E06C5F"/>
+    <circle cx="37" cy="20" r="5" fill="#E8B24A"/>
+    <circle cx="54" cy="20" r="5" fill="#5FB878"/>
+    <g font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14">
+      <text x="22" y="64"><tspan fill="#C792EA">const</tspan><tspan fill="#E6EDF3"> dev </tspan><tspan fill="#89DDFF">=</tspan><tspan fill="#E6EDF3"> {</tspan></text>
+      <text x="40" y="90"><tspan fill="#9FC3D9">nome</tspan><tspan fill="#E6EDF3">: </tspan><tspan fill="#C3E88D">"Mateus Vaz"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+      <text x="40" y="116"><tspan fill="#9FC3D9">local</tspan><tspan fill="#E6EDF3">: </tspan><tspan fill="#C3E88D">"Santo André - SP"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+      <text x="40" y="142"><tspan fill="#9FC3D9">foco</tspan><tspan fill="#E6EDF3">: [</tspan><tspan fill="#C3E88D">"web"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#C3E88D">"mobile"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#C3E88D">"api"</tspan><tspan fill="#E6EDF3">],</tspan></text>
+      <text x="22" y="168"><tspan fill="#E6EDF3">};</tspan></text>
+    </g>
+  </g>
+</svg>
