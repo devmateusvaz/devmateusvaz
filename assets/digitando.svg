@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56">
+  <style>
+    .t { font: 600 26px 'Cascadia Code', 'Fira Code', Consolas, monospace; fill: #1a7a6e; }
+    .l { opacity: 0; animation: ciclo 16s infinite; }
+    .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; } .l4 { animation-delay: 12s; }
+    .m { animation: digita 4s steps(40) infinite; }
+    @keyframes ciclo { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes digita { 0% { width: 0; } 45%, 85% { width: 900px; } 100% { width: 0; } }
+    .cursor { animation: pisca 1s step-end infinite; fill: #5fe3c4; }
+    @keyframes pisca { 50% { opacity: 0; } }
+  </style>
+  <defs><clipPath id="c"><rect class="m" x="0" y="0" width="0" height="56"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <text class="t l l1" x="450" y="37" text-anchor="middle">Apps mobile com React Native e Expo</text>
+    <text class="t l l2" x="450" y="37" text-anchor="middle">APIs em ASP.NET Core e C#</text>
+    <text class="t l l3" x="450" y="37" text-anchor="middle">Sistemas web com React e Next.js</text>
+    <text class="t l l4" x="450" y="37" text-anchor="middle">Bancos MySQL e integrações</text>
+  </g>
+</svg>
